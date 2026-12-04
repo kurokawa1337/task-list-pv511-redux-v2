@@ -1,4 +1,4 @@
-# 📋 Task List App (`task-list-pv511`)
+# Task List App (`task-list-pv511`)
 
 Застосунок списку завдань (Task List) на базі **React 19**, **TypeScript** та **Vite 8** з керуванням станом через **Redux Toolkit** (`tasksSlice` та `counterSlice`).
 
